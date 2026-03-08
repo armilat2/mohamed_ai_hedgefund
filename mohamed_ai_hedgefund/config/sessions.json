@@ -1,0 +1,25 @@
+{
+  "timezone": "Europe/Helsinki",
+  "market_reference_timezone": "Europe/Berlin",
+  "sessions": {
+    "retail_early": {
+      "start": "08:00",
+      "end": "09:00",
+      "label": "Pre-core retail activity"
+    },
+    "xetra_core": {
+      "start": "09:00",
+      "end": "17:30",
+      "label": "Xetra core session"
+    },
+    "post_core": {
+      "start": "17:30",
+      "end": "22:00",
+      "label": "Post-core activity"
+    }
+  },
+  "rules": {
+    "allow_full_execution_in_retail_early": false,
+    "allow_post_core_trading": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "use_live_fxcm_data": true,
+  "connection": "Demo",
+  "username": "D261407743",
+  "password": "Mz2000mz",
+  "url": "http://www.fxcorporate.com/Hosts.jsp",
+  "session_id": "",
+  "pin": "",
+  "symbol": "GER30",
+  "timeframe": "m5",
+  "candle_count": 200,
+
+  "test_mode": true,
+  "test_datetime_berlin": "2026-03-06 10:05:00"
+}

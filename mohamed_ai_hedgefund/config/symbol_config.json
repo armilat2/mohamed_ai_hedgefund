@@ -1,0 +1,7 @@
+{
+  "symbol": "GER30",
+  "timeframe": "m5",
+  "price_decimals": 1,
+  "point_value": 1.0,
+  "strategy_name": "dax_vwap_ema"
+}
